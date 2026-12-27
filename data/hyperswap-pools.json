@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T06:06:42.302Z",
+  "updatedAt": "2026-12-27T06:05:07.646Z",
   "source": "subgraph:hyperswap-v2+v3",
-  "total": 11066,
+  "total": 11067,
   "v2Total": 3358,
-  "v3Total": 7708,
+  "v3Total": 7709,
   "series": [
     {
       "date": 1739836800,
@@ -4064,8 +4064,8 @@
     {
       "date": 1798243200,
       "v2": 3358,
-      "v3": 7708,
-      "total": 11066
+      "v3": 7709,
+      "total": 11067
     }
   ]
 }
